@@ -1,0 +1,77 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include<time.h>
+
+int main(){
+    int comp_choice;
+    int player_choice;
+    int player_score=0;
+    srand(time(NULL));
+    comp_choice=(rand()%6)+1;
+    do{
+    printf("\n---------------");
+    printf("welcome to hand cricket game");
+    printf("---------------");
+    printf("\nEnter runs(1-6) :\n");
+    scanf("%d",&player_choice);
+    switch(player_choice){
+        case 1:
+        printf("\nyou hit 1 run");
+        break;
+        case 2:
+        printf("\nyou hit 2 runs");
+        break;
+        case 3:
+        printf("\nyou hit 3 runs");
+        break;
+        case 4:
+        printf("\nyou hit 4 runs");
+        break;
+        case 5:
+        printf("\nyou hit 5 runs");
+        break;
+        case 6:
+        printf("\nyou hit 6 runs");
+        break;
+    }
+    switch(comp_choice){
+        case 1:
+        printf("\ncomputer genarted 1 run");
+        break;
+        case 2:
+        printf("\ncomputer genarated 2 runs");
+        break;
+        case 3:
+        printf("\ncomputer genarated 3 runs");
+        break;
+        case 4:
+        printf("\ncomputer genarated 4 runs");
+        break;
+        case 5:
+        printf("\ncomputer genarated 5 runs");
+        break;
+        case 6:
+        printf("\ncomputer genarated 6 runs");
+        break;
+    }
+  
+     if(comp_choice==player_choice){
+        printf("\noutt!!");
+        printf("\nfinal score is\n");
+        printf("%d",player_score);
+        break;
+    }
+    else{
+        player_score+=player_choice;
+        printf("\ncurrent score is:");
+        printf("%d",player_score);
+    
+    }
+    }while(player_choice);
+    
+    
+    
+    
+    
+   return 0; 
+}
